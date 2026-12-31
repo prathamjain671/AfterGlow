@@ -9,8 +9,8 @@ AfterGlow's own code is under the [MIT License](LICENSE). It uses the components
 | [NAudio.Wasapi and NAudio.Core](https://github.com/naudio/NAudio) | 3.4.0 | © Mark Heath 2026 | MIT, text below |
 | [YamlDotNet](https://github.com/aaubry/YamlDotNet) | 18.1.2 | Copyright (c) Antoine Aubry and contributors | MIT, text below |
 | [System.Numerics.Tensors](https://github.com/dotnet/runtime) | 9.0.0 | © Microsoft Corporation. All rights reserved. | MIT, text below, plus its [third-party notices](licenses/system-numerics-tensors-THIRD-PARTY-NOTICES.txt) |
-| [.NET runtime](https://github.com/dotnet/runtime) | 10.0.11 | Copyright (c) .NET Foundation and Contributors | [MIT](licenses/dotnet-runtime-LICENSE.txt), plus its [third-party notices](licenses/dotnet-runtime-THIRD-PARTY-NOTICES.txt) |
-| [Windows Desktop runtime (WPF and Windows Forms)](https://github.com/dotnet/wpf) | 10.0.11 | Copyright (c) .NET Foundation and Contributors | [MIT](licenses/windows-desktop-LICENSE.txt) |
+| [.NET runtime](https://github.com/dotnet/runtime) | 10.0.16 | Copyright (c) .NET Foundation and Contributors | [MIT](licenses/dotnet-runtime-LICENSE.txt), plus its [third-party notices](licenses/dotnet-runtime-THIRD-PARTY-NOTICES.txt) |
+| [Windows Desktop runtime (WPF and Windows Forms)](https://github.com/dotnet/wpf) | 10.0.16 | Copyright (c) .NET Foundation and Contributors | [MIT](licenses/windows-desktop-LICENSE.txt) |
 | Windows SDK projections for .NET (`Microsoft.Windows.SDK.NET.Ref`) | 10.0.19041.57 | © Microsoft Corporation. All rights reserved. | [Windows SDK license](https://aka.ms/WinSDKLicenseURL) |
 
 ## Used only to build and test

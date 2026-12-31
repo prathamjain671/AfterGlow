@@ -1,16 +1,12 @@
 # Builds the standalone EXE and a release ZIP in artifacts\release.
-# -SkipTests is for CI, where the tests already ran in their own job.
-param([switch]$SkipTests)
 $ErrorActionPreference='Stop'
 Set-Location -LiteralPath (Split-Path $PSScriptRoot)
-if(!$SkipTests){& "$PSScriptRoot\test.ps1"}
+& "$PSScriptRoot\test.ps1"
 $stage=Join-Path "$pwd\artifacts" ("publish-"+[Guid]::NewGuid().ToString('N'))
-# The publish lock file matches the pinned SDK. A newer SDK carries a newer
-# runtime, so it restores without the lock instead of failing with NU1004.
-$pinned=(Get-Content -Raw .\global.json | ConvertFrom-Json).sdk.version
-if((dotnet --version) -eq $pinned){$restore='-p:NuGetLockFilePath=packages.publish.lock.json','-p:RestoreLockedMode=true'}
-else{$restore=,'-p:RestorePackagesWithLockFile=false'}
-dotnet publish .\src\Afterglow.App\Afterglow.App.csproj -c Release -r win-x64 --self-contained true @restore -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:PublishTrimmed=false -p:DebugType=None -p:DebugSymbols=false -o $stage
+# test.ps1 has just checked every package against the committed lock files.
+# Publishing also restores the .NET runtime that comes with the installed SDK,
+# so it uses a temporary lock file and works with any newer SDK.
+dotnet publish .\src\Afterglow.App\Afterglow.App.csproj -c Release -r win-x64 --self-contained true '-p:NuGetLockFilePath=obj\publish.lock.json' -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:PublishTrimmed=false -p:DebugType=None -p:DebugSymbols=false -o $stage
 if($LASTEXITCODE){throw 'Publish failed'}
 if((Get-ChildItem -LiteralPath $stage -Force).Count -ne 1){throw 'Unexpected publish contents'}
 

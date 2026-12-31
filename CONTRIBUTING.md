@@ -42,4 +42,5 @@ Lyric styles are in `Scenes.cs` and `Chat.cs`. The settings panels are in `Shell
 ## Make a release
 
 1. Set `<Version>` in `src/Afterglow.App/Afterglow.App.csproj`, then update `CHANGELOG.md` and `docs/release-notes.md`.
-2. Push a matching tag, such as `v1.6.1`. GitHub Actions tests, builds and publishes the ZIP with its SHA-256 file.
+2. Run the **Release** workflow by hand on GitHub for a trial build. Check that the .NET version in `THIRD-PARTY-NOTICES.md` matches the one it used.
+3. Push a matching tag, such as `v1.6.1`. GitHub Actions tests, builds and publishes the ZIP with its SHA-256 file.
