@@ -1,0 +1,7 @@
+<Solution>
+<Project Path="src/Afterglow.Core/Afterglow.Core.csproj"/>
+<Project Path="src/Afterglow.Windows/Afterglow.Windows.csproj"/>
+<Project Path="src/Afterglow.App/Afterglow.App.csproj"/>
+<Project Path="tests/Afterglow.Core.Tests/Afterglow.Core.Tests.csproj"/>
+<Project Path="tests/Afterglow.Windows.Tests/Afterglow.Windows.Tests.csproj"/>
+</Solution>

@@ -1,0 +1,4 @@
+<Project><PropertyGroup>
+<Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+<PlatformTarget>x64</PlatformTarget><LangVersion>14</LangVersion>
+</PropertyGroup></Project>

@@ -1,0 +1,23 @@
+version: "1.0"
+metadata:
+  title: "Window Seat"
+  artist: "Afterglow Demo"
+  duration_ms: 8000
+lines:
+  - text: "Amber follows rain"
+    start_ms: 500
+    end_ms: 2450
+    words:
+      - { text: "Amber ", start_ms: 500, end_ms: 1050 }
+      - { text: "follows ", start_ms: 1050, end_ms: 1640 }
+      - { text: "rain", start_ms: 1640, end_ms: 2450 }
+  - text: "रात में रंग"
+    start_ms: 3200
+    end_ms: 5100
+    words:
+      - { text: "रात ", start_ms: 3200 }
+      - { text: "में ", start_ms: 3800 }
+      - { text: "रंग", start_ms: 4150 }
+  - text: "One last window"
+    start_ms: 5800
+    end_ms: 7400

@@ -1,0 +1,20 @@
+# Build output
+**/bin/
+**/obj/
+artifacts/
+TestResults/
+
+# Editors and local tools
+.vs/
+.idea/
+*.user
+*.suo
+.claude/
+
+# Local settings, logs and media never belong in the repository
+settings.json
+settings.json.bak
+*.log
+*.mp4
+*.wav
+.env
